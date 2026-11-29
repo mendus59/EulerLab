@@ -5,7 +5,7 @@
 
 A learning companion for mathematics, starting with **differential equations**.
 
-**Live site:** https://mendus59.github.io/EulerLab/
+**Live site:** https://patmendus.com/EulerLab/
 
 - **Step-by-step solver.** Type an ODE (with a visual math editor and symbol palette, or plain text) and get annotated work: classification, the method, every step, the general solution, the solution of the initial value problem, and an automatic check that substitutes the answer back into the equation.
 - **Slope fields.** Every first-order result has an interactive slope field; click to trace solutions.
