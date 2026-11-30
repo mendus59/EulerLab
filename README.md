@@ -1,5 +1,19 @@
 # EulerLab
 
+<!-- site-summary:start -->
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
+     Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
+     See CLAUDE.md ("Site summary"). -->
+A free learning companion for mathematics that starts with differential equations, with a solver that shows every step.
+
+- Type an ODE with the visual math editor or plain text and get annotated, step-by-step work.
+- Shows the classification, the method, each step, the general solution and the initial value solution.
+- Checks every answer automatically by substituting it back into the equation.
+- Handles separable, linear, exact, Bernoulli and homogeneous first-order equations, and constant-coefficient and Cauchy-Euler second-order ones.
+- Every first-order result comes with an interactive slope field; click to trace solutions.
+- Method guides with KaTeX math link straight to the solver, and everything runs in your browser.
+<!-- site-summary:end -->
+
 <!-- site-screenshot: docs/screenshot.jpg -->
 ![Screenshot of EulerLab](docs/screenshot.jpg)
 
@@ -102,3 +116,7 @@ src/components/ MathInput (MathLive), StepList, SlopeField, ...
 src/pages/      Home, Subject, Lesson/Guide, Solver
 tests/          vitest suite
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
